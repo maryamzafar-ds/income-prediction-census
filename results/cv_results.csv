@@ -1,0 +1,4 @@
+Model,CV ROC-AUC (mean),CV ROC-AUC (std),CV PR-AUC,CV F1
+Logistic Regression,0.9076,0.0035,0.7714,0.6786
+Random Forest,0.9211,0.0028,0.8129,0.708
+HistGradientBoosting,0.9276,0.0029,0.826,0.7115

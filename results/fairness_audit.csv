@@ -1,0 +1,8 @@
+Attribute,Group,N,Actual >50K rate,Predicted >50K rate,TPR (Recall),FPR
+sex,Female,3213,0.105,0.105,0.68,0.038
+sex,Male,6544,0.305,0.334,0.765,0.145
+race,Amer-Indian-Eskimo,101,0.079,0.079,0.75,0.022
+race,Asian-Pac-Islander,274,0.274,0.299,0.653,0.166
+race,Black,946,0.118,0.109,0.679,0.032
+race,Other,70,0.114,0.129,0.875,0.032
+race,White,8366,0.255,0.277,0.759,0.112

@@ -1,0 +1,7 @@
+,Threshold 0.50,Threshold 0.66
+ROC-AUC,0.9266,0.9266
+PR-AUC,0.8237,0.8237
+Accuracy,0.8271,0.8624
+Precision,0.5951,0.6968
+Recall,0.8694,0.7526
+F1,0.7066,0.7236
