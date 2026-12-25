@@ -15,18 +15,14 @@ This is a binary classification task on an imbalanced dataset (23.9% positive cl
 - **Access:** through `sklearn.datasets.fetch_openml(data_id=1590)` (OpenML 1590). No manual download is needed.
 - **Size:** 48,842 raw records, 14 features (6 numeric, 8 categorical)
 - **Known issues:** missing values encoded as `?` in workclass, occupation and native-country; 57 duplicate rows.
-- The dataset is not redistributed in this repository. It is downloaded automatically by the notebooks.
+- The dataset is not redistributed in this repository. It is downloaded automatically by the notebook.
 
 ## Workflow
 
-| Notebook | Purpose |
-|---|---|
-| `notebooks/01_eda.ipynb` | Loading, missing values, class distribution, correlation analysis |
-| `notebooks/02_preprocessing.ipynb` | Duplicate removal, feature engineering, stratified split, preprocessing pipeline |
-| `notebooks/03_model_training.ipynb` | 5-fold CV of three models, RandomizedSearchCV tuning, out-of-fold threshold selection |
-| `notebooks/04_evaluation.ipynb` | Test evaluation, confusion matrix, permutation importance, fairness audit, calibration |
-
-Run the notebooks in the order above. Each notebook is self-contained and reloads the data.
+The full pipeline is in `notebooks/income_prediction.ipynb`:
+EDA, cleaning and feature engineering, stratified split, preprocessing pipeline, 5-fold CV of three models,
+RandomizedSearchCV tuning, out-of-fold threshold selection, test evaluation, permutation importance,
+fairness audit and calibration.
 
 ## Key results (test set)
 
@@ -47,21 +43,17 @@ Run the notebooks in the order above. Each notebook is self-contained and reload
 
 ## How to run
 
-1. Open the notebooks in Google Colab (File > Upload notebook) or on a local machine.
-2. Install dependencies if running locally: `pip install -r requirements.txt`
-3. Run the notebooks in order from top to bottom.
+1. Open `notebooks/income_prediction.ipynb` in Google Colab (File > Upload notebook).
+2. Run all cells from top to bottom. The dataset downloads automatically.
+3. For local use: `pip install -r requirements.txt`, then run the notebook in Jupyter.
 
 ## Repository structure
 
 ```
-project-repository/
+income-prediction-census/
 ├── README.md
 ├── requirements.txt
-├── notebooks/
-│   ├── 01_eda.ipynb
-│   ├── 02_preprocessing.ipynb
-│   ├── 03_model_training.ipynb
-│   └── 04_evaluation.ipynb
-├── figures/          (plots used in the report and slides)
-└── results/          (CSV result tables and the saved model)
+├── notebooks/        income_prediction.ipynb
+├── figures/          plots used in the report and slides
+└── results/          CSV result tables and the saved model (best_income_model.joblib)
 ```
